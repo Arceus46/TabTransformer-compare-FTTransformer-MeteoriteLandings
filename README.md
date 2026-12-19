@@ -2,7 +2,6 @@
 
 Eksperimen klasifikasi biner pada dataset **Meteorite Landings** (The Meteoritical Society, melalui NASA Open Data Portal) untuk memprediksi apakah jatuhnya sebuah meteorit **teramati** (*Fell*) atau **ditemukan belakangan** (*Found*). Proyek ini membandingkan model *Transformer* untuk data tabular dengan baseline klasik pada lima pembagian data acak.
 
-> **Status:** eksperimen untuk penulisan jurnal. Hasil di bawah adalah rata-rata dari 5 seed, bukan satu kali percobaan.
 
 ## Ringkasan
 
